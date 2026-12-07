@@ -2,31 +2,23 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg" />
-  <img src="./banner-light.svg" alt="Rahaf Fallatah · Front-End Developer · I turn ideas into interfaces" width="100%" />
+  <img src="./banner-light.svg" alt="Rahaf Fallatah · Software Engineer · Full-stack, front-end at heart" width="100%" />
 </picture>
 
 <br />
 
-<a href="https://rahaffallatah.com"><img src="https://img.shields.io/badge/Portfolio-9A5CF0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/rahaffalatah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:rahaf77553@gmail.com"><img src="https://img.shields.io/badge/Email-FF7FB5?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+<a href=""><img src="https://img.shields.io/badge/Portfolio-9A5CF0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href=""><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:"><img src="https://img.shields.io/badge/Email-FF7FB5?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 
 </div>
 
 <br />
 
-## 🦋 &nbsp;Hi there
-
-```ts
-const rahaf = {
-  role: 'Front-End Developer',
-  loves: ['motion', 'tiny details', 'Arabic-first interfaces'],
-  believes: 'a good interface is one you enjoy using',
-  building: 'Lavendra, a salon booking platform',
-  languages: ['العربية', 'English'],
-};
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./about-dark.svg" />
+  <img src="./about-light.svg" alt="whoami: Rahaf Fallatah, Software Engineer. Front: React, TypeScript, Next.js, Tailwind CSS. Back: Python, Django, Prisma, PostgreSQL. Building Lavendra." width="100%" />
+</picture>
 
 <br />
 
@@ -42,40 +34,26 @@ const rahaf = {
 
 ## ✨ &nbsp;Featured work
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🌐 Portfolio v2</h3>
-      <p>My personal site, rebuilt from scratch: motion, light and dark themes, Arabic and English.</p>
-      <p>
-        <img src="https://img.shields.io/badge/live-2EA043?style=flat-square" alt="Live" />
-        <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      </p>
-      <a href="https://github.com/rahaf-af/my_portfolio"><b>View repo →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>📊 Marsad · مرصد</h3>
-      <p>The Saudi labor market in numbers, clear enough for everyone: unemployment, wages, and women's participation in every region.</p>
-      <p>
-        <img src="https://img.shields.io/badge/live-2EA043?style=flat-square" alt="Live" />
-        <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React" />
-        <img src="https://img.shields.io/badge/Ant_Design-1677FF?style=flat-square&logo=antdesign&logoColor=white" alt="Ant Design" />
-      </p>
-      <a href=""><b>View repo →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>💜 Lavendra</h3>
-      <p>Booking and management for women's salons, for customers, staff, and supervisors.</p>
-      <p>
-        <img src="https://img.shields.io/badge/building-9A5CF0?style=flat-square" alt="Building" />
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-      </p>
-      <a href=""><b>View repo →</b></a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/rahaf-af/my_portfolio">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./card-portfolio-dark.svg" />
+  <img src="./card-portfolio-light.svg" alt="Portfolio v2: my personal site, rebuilt from scratch. React, TypeScript, Vite." width="100%" />
+</picture>
+</a>
+
+<a href="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./card-marsad-dark.svg" />
+  <img src="./card-marsad-light.svg" alt="Marsad: an interactive dashboard of the Saudi labor market. React, TypeScript, Ant Design, TanStack Query." width="100%" />
+</picture>
+</a>
+
+<a href="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./card-lavendra-dark.svg" />
+  <img src="./card-lavendra-light.svg" alt="Lavendra: a salon booking platform, in progress. Next.js, TypeScript, Prisma, PostgreSQL." width="100%" />
+</picture>
+</a>
 
 <br />
 
