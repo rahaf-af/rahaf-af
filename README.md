@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
-  <img src="./banner-light.svg" alt="Rahaf Fallatah · Software Engineer · Full-stack, front-end at heart" width="100%" />
+  <img src="./banner-light.svg" alt="Rahaf Fallatah · Software Engineer · I care about the small details that make experiences memorable" width="100%" />
 </picture>
 
 <br />
