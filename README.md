@@ -8,9 +8,9 @@
 
 <br />
 
-<a href=""><img src="https://img.shields.io/badge/Portfolio-9A5CF0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href=""><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:"><img src="https://img.shields.io/badge/Email-FF7FB5?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/rahaffalatah"><img src="https://img.shields.io/badge/Portfolio-9A5CF0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/rahaffalatah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:rahaf77553@gmail.com"><img src="https://img.shields.io/badge/Email-FF7FB5?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 
 </div>
 
