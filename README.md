@@ -6,6 +6,7 @@
 </picture>
 
 <br />
+<br />
 
 <a href="https://rahaffallatah.com"><img src="./btn-portfolio.svg" alt="Portfolio" width="200" /></a>
 <a href="https://www.linkedin.com/in/rahaffalatah"><img src="./btn-linkedin.svg" alt="LinkedIn" width="200" /></a>
@@ -20,6 +21,7 @@
   <img src="./about-light.svg" alt="whoami: Rahaf Fallatah, Software Engineer. Front: React, TypeScript, Next.js, Tailwind CSS. Back: Python, Django, Prisma, PostgreSQL. Building Lavendra." width="100%" />
 </picture>
 
+<br />
 <br />
 
 <picture>
